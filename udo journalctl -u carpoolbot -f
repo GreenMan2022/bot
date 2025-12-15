@@ -1,0 +1,5 @@
+● carpoolbot.service - CarPoolBot Telegram Bot
+     Loaded: loaded (/etc/systemd/system/carpoolbot.service; enabled; vendor preset: enabled)
+     Active: activating (auto-restart) (Result: exit-code) since Fri 2025-12-12 14:27:16 CET; 4ms ago
+    Process: 59046 ExecStart=/home/botuser/carpoolbot/venv/bin/python /home/botuser/carpoolbot/main.py [0;1;31m(code=exited, status=217/USER)[0m
+   Main PID: 59046 (code=exited, status=217/USER)

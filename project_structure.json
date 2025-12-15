@@ -1,0 +1,23 @@
+{
+  "project_dir": "G:/Проекты/Бот/БОТ — копия",
+  "structure": [
+    "requirements.txt",
+    ".env",
+    "main.py",
+    "config.py",
+    "handlers/__init__.py",
+    "handlers/start.py",
+    "handlers/profile.py",
+    "handlers/ride_offer.py",
+    "handlers/ride_search.py",
+    "handlers/booking.py",
+    "handlers/blacklist.py",
+    "handlers/ride_management.py",
+    "handlers/admin.py",
+    "models/__init__.py",
+    "models/ride.py",
+    "utils/__init__.py",
+    "utils/database.py"
+  ],
+  "created_at": 1765646300.4516735
+}

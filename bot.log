@@ -1,0 +1,740 @@
+2025-12-14 22:16:52,961 - __main__ - INFO - ==================================================
+2025-12-14 22:16:52,962 - __main__ - INFO - ЗАПУСК БОТА CARPOOLBOT
+2025-12-14 22:16:52,962 - __main__ - INFO - ==================================================
+2025-12-14 22:16:52,962 - __main__ - INFO - Инициализация базы данных...
+2025-12-14 22:16:52,987 - __main__ - INFO - База данных инициализирована успешно
+2025-12-14 22:16:53,425 - __main__ - INFO - Установлено 9 команд бота (без админских)
+2025-12-14 22:16:53,426 - __main__ - INFO - Все маршрутизаторы загружены
+2025-12-14 22:16:53,426 - __main__ - INFO - Фоновая задача очистки старых поездок запущена
+2025-12-14 22:16:53,507 - __main__ - INFO - Вебхук удален, обновления сброшены
+2025-12-14 22:16:53,507 - __main__ - INFO - ==================================================
+2025-12-14 22:16:53,507 - __main__ - INFO - Бот успешно запущен!
+2025-12-14 22:16:53,507 - __main__ - INFO - Доступные фоновые задачи:
+2025-12-14 22:16:53,508 - __main__ - INFO - 1. Очистка поездок старше 7 дней (каждый час)
+2025-12-14 22:16:53,508 - __main__ - INFO - ==================================================
+2025-12-14 22:16:53,508 - __main__ - INFO - Для остановки нажмите Ctrl+C
+2025-12-14 22:16:53,508 - __main__ - INFO - ==================================================
+2025-12-14 22:16:53,508 - aiogram.dispatcher - INFO - Start polling
+2025-12-14 22:16:53,587 - aiogram.dispatcher - INFO - Run polling for bot @edempvktoekat_bot id=8206789607 - 'CarPool'
+2025-12-14 22:17:08,805 - aiogram.event - INFO - Update id=48036479 is handled. Duration 280 ms by bot id=8206789607
+2025-12-14 22:17:13,243 - aiogram.event - INFO - Update id=48036480 is handled. Duration 108 ms by bot id=8206789607
+2025-12-14 22:17:14,843 - aiogram.event - INFO - Update id=48036481 is handled. Duration 202 ms by bot id=8206789607
+2025-12-14 22:17:18,285 - aiogram.event - INFO - Update id=48036482 is handled. Duration 125 ms by bot id=8206789607
+2025-12-14 22:17:19,528 - aiogram.event - INFO - Update id=48036483 is handled. Duration 94 ms by bot id=8206789607
+2025-12-14 22:17:21,409 - aiogram.event - INFO - Update id=48036484 is handled. Duration 187 ms by bot id=8206789607
+2025-12-14 22:17:24,107 - aiogram.event - INFO - Update id=48036485 is handled. Duration 375 ms by bot id=8206789607
+2025-12-14 22:17:28,747 - aiogram.event - INFO - Update id=48036486 is handled. Duration 125 ms by bot id=8206789607
+2025-12-14 22:17:31,519 - aiogram.event - INFO - Update id=48036487 is handled. Duration 109 ms by bot id=8206789607
+2025-12-14 22:17:33,511 - aiogram.event - INFO - Update id=48036488 is handled. Duration 109 ms by bot id=8206789607
+2025-12-14 22:17:35,625 - aiogram.event - INFO - Update id=48036489 is handled. Duration 219 ms by bot id=8206789607
+2025-12-14 22:17:36,837 - aiogram.event - INFO - Update id=48036490 is handled. Duration 202 ms by bot id=8206789607
+2025-12-14 22:17:40,002 - aiogram.event - INFO - Update id=48036491 is handled. Duration 125 ms by bot id=8206789607
+2025-12-14 22:17:42,021 - aiogram.event - INFO - Update id=48036492 is handled. Duration 172 ms by bot id=8206789607
+2025-12-14 22:20:11,570 - __main__ - INFO - ==================================================
+2025-12-14 22:20:11,570 - __main__ - INFO - ЗАПУСК БОТА CARPOOLBOT
+2025-12-14 22:20:11,570 - __main__ - INFO - ==================================================
+2025-12-14 22:20:11,570 - __main__ - INFO - Инициализация базы данных...
+2025-12-14 22:20:11,572 - __main__ - INFO - База данных инициализирована успешно
+2025-12-14 22:20:11,999 - __main__ - INFO - Установлено 9 команд бота (без админских)
+2025-12-14 22:20:11,999 - __main__ - INFO - Все маршрутизаторы загружены
+2025-12-14 22:20:11,999 - __main__ - INFO - Фоновая задача очистки старых поездок запущена
+2025-12-14 22:20:12,077 - __main__ - INFO - Вебхук удален, обновления сброшены
+2025-12-14 22:20:12,078 - __main__ - INFO - ==================================================
+2025-12-14 22:20:12,078 - __main__ - INFO - Бот успешно запущен!
+2025-12-14 22:20:12,078 - __main__ - INFO - Доступные фоновые задачи:
+2025-12-14 22:20:12,078 - __main__ - INFO - 1. Очистка поездок старше 7 дней (каждый час)
+2025-12-14 22:20:12,078 - __main__ - INFO - ==================================================
+2025-12-14 22:20:12,078 - __main__ - INFO - Для остановки нажмите Ctrl+C
+2025-12-14 22:20:12,078 - __main__ - INFO - ==================================================
+2025-12-14 22:20:12,078 - aiogram.dispatcher - INFO - Start polling
+2025-12-14 22:20:12,157 - aiogram.dispatcher - INFO - Run polling for bot @edempvktoekat_bot id=8206789607 - 'CarPool'
+2025-12-14 22:20:26,919 - aiogram.event - INFO - Update id=48036493 is handled. Duration 265 ms by bot id=8206789607
+2025-12-14 22:20:28,172 - aiogram.event - INFO - Update id=48036494 is handled. Duration 155 ms by bot id=8206789607
+2025-12-14 22:20:31,476 - aiogram.event - INFO - Update id=48036495 is handled. Duration 265 ms by bot id=8206789607
+2025-12-14 22:20:32,731 - aiogram.event - INFO - Update id=48036496 is handled. Duration 93 ms by bot id=8206789607
+2025-12-14 22:20:35,351 - aiogram.event - INFO - Update id=48036497 is handled. Duration 234 ms by bot id=8206789607
+2025-12-14 22:20:36,975 - aiogram.event - INFO - Update id=48036498 is handled. Duration 202 ms by bot id=8206789607
+2025-12-14 22:20:40,475 - aiogram.event - INFO - Update id=48036499 is handled. Duration 109 ms by bot id=8206789607
+2025-12-14 22:20:42,732 - handlers.ride_offer - INFO - DEBUG _finalize_ride state data: {'from_city': 'Екатеринбург', 'to_city': 'Первоуральск', '_last_message': 'seats', 'seats': 3, 'date': '2025-12-14', 'time': '22:00', 'price': 150}
+2025-12-14 22:20:42,841 - aiogram.event - INFO - Update id=48036500 is handled. Duration 109 ms by bot id=8206789607
+2025-12-14 22:46:43,721 - aiogram.event - INFO - Update id=48036501 is handled. Duration 109 ms by bot id=8206789607
+2025-12-14 22:46:44,864 - aiogram.event - INFO - Update id=48036502 is handled. Duration 108 ms by bot id=8206789607
+2025-12-14 22:46:46,970 - aiogram.event - INFO - Update id=48036503 is handled. Duration 109 ms by bot id=8206789607
+2025-12-14 22:46:48,789 - aiogram.event - INFO - Update id=48036504 is handled. Duration 109 ms by bot id=8206789607
+2025-12-14 22:46:50,838 - aiogram.event - INFO - Update id=48036505 is handled. Duration 202 ms by bot id=8206789607
+2025-12-14 22:46:52,046 - aiogram.event - INFO - Update id=48036506 is handled. Duration 187 ms by bot id=8206789607
+2025-12-14 22:46:54,967 - aiogram.event - INFO - Update id=48036507 is handled. Duration 125 ms by bot id=8206789607
+2025-12-14 22:46:58,238 - handlers.ride_offer - INFO - DEBUG _finalize_ride state data: {'from_city': 'Екатеринбург', 'to_city': 'Первоуральск', '_last_message': 'seats', 'seats': 3, 'date': '2025-12-16', 'time': '20:00', 'price': 150}
+2025-12-14 22:46:58,342 - aiogram.event - INFO - Update id=48036508 is handled. Duration 109 ms by bot id=8206789607
+2025-12-14 22:53:19,327 - __main__ - INFO - ==================================================
+2025-12-14 22:53:19,327 - __main__ - INFO - ЗАПУСК БОТА CARPOOLBOT
+2025-12-14 22:53:19,327 - __main__ - INFO - ==================================================
+2025-12-14 22:53:19,328 - __main__ - INFO - Инициализация базы данных...
+2025-12-14 22:53:19,329 - __main__ - INFO - База данных инициализирована успешно
+2025-12-14 22:53:19,887 - __main__ - INFO - Установлено 9 команд бота (без админских)
+2025-12-14 22:53:19,888 - __main__ - INFO - Все маршрутизаторы загружены
+2025-12-14 22:53:19,888 - __main__ - INFO - Фоновая задача очистки старых поездок запущена
+2025-12-14 22:53:19,975 - __main__ - INFO - Вебхук удален, обновления сброшены
+2025-12-14 22:53:19,976 - __main__ - INFO - ==================================================
+2025-12-14 22:53:19,976 - __main__ - INFO - Бот успешно запущен!
+2025-12-14 22:53:19,976 - __main__ - INFO - Доступные фоновые задачи:
+2025-12-14 22:53:19,976 - __main__ - INFO - 1. Очистка поездок старше 7 дней (каждый час)
+2025-12-14 22:53:19,976 - __main__ - INFO - ==================================================
+2025-12-14 22:53:19,977 - __main__ - INFO - Для остановки нажмите Ctrl+C
+2025-12-14 22:53:19,977 - __main__ - INFO - ==================================================
+2025-12-14 22:53:19,977 - aiogram.dispatcher - INFO - Start polling
+2025-12-14 22:53:20,060 - aiogram.dispatcher - INFO - Run polling for bot @edempvktoekat_bot id=8206789607 - 'CarPool'
+2025-12-14 22:53:26,010 - aiogram.event - INFO - Update id=48036509 is handled. Duration 297 ms by bot id=8206789607
+2025-12-14 22:53:28,338 - aiogram.event - INFO - Update id=48036510 is handled. Duration 234 ms by bot id=8206789607
+2025-12-14 22:53:31,027 - aiogram.event - INFO - Update id=48036511 is handled. Duration 109 ms by bot id=8206789607
+2025-12-14 22:53:32,907 - aiogram.event - INFO - Update id=48036512 is handled. Duration 140 ms by bot id=8206789607
+2025-12-14 22:53:35,086 - aiogram.event - INFO - Update id=48036513 is handled. Duration 202 ms by bot id=8206789607
+2025-12-14 22:53:43,610 - aiogram.event - INFO - Update id=48036514 is handled. Duration 218 ms by bot id=8206789607
+2025-12-14 22:53:45,014 - aiogram.event - INFO - Update id=48036515 is handled. Duration 202 ms by bot id=8206789607
+2025-12-14 22:53:48,424 - aiogram.event - INFO - Update id=48036516 is handled. Duration 202 ms by bot id=8206789607
+2025-12-14 22:53:52,046 - aiogram.event - INFO - Update id=48036517 is handled. Duration 265 ms by bot id=8206789607
+2025-12-14 22:53:53,849 - aiogram.event - INFO - Update id=48036518 is handled. Duration 218 ms by bot id=8206789607
+2025-12-14 22:53:57,790 - aiogram.event - INFO - Update id=48036519 is handled. Duration 109 ms by bot id=8206789607
+2025-12-14 22:54:01,538 - handlers.ride_offer - INFO - DEBUG _finalize_ride state data: {'from_city': 'Екатеринбург', 'to_city': 'Первоуральск', '_last_message': 'seats', 'seats': 3, 'date': '2025-12-14', 'selected_hour': '22', 'time': '22:45', 'price': 150}
+2025-12-14 22:54:01,686 - aiogram.event - INFO - Update id=48036520 is handled. Duration 156 ms by bot id=8206789607
+2025-12-14 22:54:24,794 - aiogram.event - INFO - Update id=48036521 is handled. Duration 125 ms by bot id=8206789607
+2025-12-14 22:54:25,941 - aiogram.event - INFO - Update id=48036522 is handled. Duration 109 ms by bot id=8206789607
+2025-12-14 22:54:28,832 - aiogram.event - INFO - Update id=48036523 is handled. Duration 202 ms by bot id=8206789607
+2025-12-14 22:54:30,534 - aiogram.event - INFO - Update id=48036524 is handled. Duration 280 ms by bot id=8206789607
+2025-12-14 22:54:33,075 - aiogram.event - INFO - Update id=48036525 is handled. Duration 219 ms by bot id=8206789607
+2025-12-14 22:54:39,119 - aiogram.event - INFO - Update id=48036526 is handled. Duration 218 ms by bot id=8206789607
+2025-12-14 22:54:47,273 - aiogram.event - INFO - Update id=48036527 is handled. Duration 219 ms by bot id=8206789607
+2025-12-14 22:54:48,654 - aiogram.event - INFO - Update id=48036528 is handled. Duration 312 ms by bot id=8206789607
+2025-12-14 22:54:52,610 - aiogram.event - INFO - Update id=48036529 is handled. Duration 108 ms by bot id=8206789607
+2025-12-14 22:54:55,128 - aiogram.event - INFO - Update id=48036530 is handled. Duration 125 ms by bot id=8206789607
+2025-12-14 22:54:56,494 - aiogram.event - INFO - Update id=48036531 is handled. Duration 202 ms by bot id=8206789607
+2025-12-14 22:55:04,080 - aiogram.event - INFO - Update id=48036532 is handled. Duration 202 ms by bot id=8206789607
+2025-12-14 22:55:11,810 - aiogram.event - INFO - Update id=48036533 is handled. Duration 219 ms by bot id=8206789607
+2025-12-14 22:55:15,664 - aiogram.event - INFO - Update id=48036534 is handled. Duration 109 ms by bot id=8206789607
+2025-12-14 22:55:20,118 - aiogram.event - INFO - Update id=48036535 is handled. Duration 108 ms by bot id=8206789607
+2025-12-14 22:55:21,596 - aiogram.event - INFO - Update id=48036536 is handled. Duration 140 ms by bot id=8206789607
+2025-12-14 22:55:22,932 - aiogram.event - INFO - Update id=48036537 is handled. Duration 233 ms by bot id=8206789607
+2025-12-14 22:55:27,464 - handlers.booking - INFO - Обработка бронирования от пользователя 1411829425, callback: book_1
+2025-12-14 22:55:27,478 - handlers.booking - INFO - Создано бронирование ID: 1
+2025-12-14 22:55:27,484 - handlers.booking - INFO - Автоподтверждение водителя 1411829425: False
+2025-12-14 22:55:27,820 - handlers.booking - INFO - Запрос на подтверждение отправлен водителю для booking_id: 1
+2025-12-14 22:55:27,820 - aiogram.event - INFO - Update id=48036538 is handled. Duration 359 ms by bot id=8206789607
+2025-12-14 22:55:32,626 - handlers.booking - INFO - Бронирование 1 подтверждено водителем 1411829425
+2025-12-14 22:55:32,626 - aiogram.event - INFO - Update id=48036539 is handled. Duration 594 ms by bot id=8206789607
+2025-12-14 22:55:40,122 - aiogram.event - INFO - Update id=48036540 is handled. Duration 125 ms by bot id=8206789607
+2025-12-14 22:55:41,182 - aiogram.event - INFO - Update id=48036541 is handled. Duration 187 ms by bot id=8206789607
+2025-12-14 22:55:42,819 - aiogram.event - INFO - Update id=48036542 is handled. Duration 359 ms by bot id=8206789607
+2025-12-14 22:55:44,898 - aiogram.event - INFO - Update id=48036543 is handled. Duration 109 ms by bot id=8206789607
+2025-12-14 22:55:46,108 - aiogram.event - INFO - Update id=48036544 is handled. Duration 296 ms by bot id=8206789607
+2025-12-14 22:55:47,788 - handlers.booking - INFO - Обработка бронирования от пользователя 949563198, callback: book_1
+2025-12-14 22:55:47,795 - handlers.booking - INFO - Создано бронирование ID: 2
+2025-12-14 22:55:47,801 - handlers.booking - INFO - Автоподтверждение водителя 1411829425: False
+2025-12-14 22:55:48,200 - handlers.booking - INFO - Запрос на подтверждение отправлен водителю для booking_id: 2
+2025-12-14 22:55:48,200 - aiogram.event - INFO - Update id=48036545 is handled. Duration 406 ms by bot id=8206789607
+2025-12-14 22:55:56,781 - handlers.booking - INFO - Бронирование 2 подтверждено водителем 1411829425
+2025-12-14 22:55:56,781 - aiogram.event - INFO - Update id=48036546 is handled. Duration 327 ms by bot id=8206789607
+2025-12-14 18:59:19,067 - __main__ - INFO - ==================================================
+2025-12-14 18:59:19,068 - __main__ - INFO - ЗАПУСК БОТА CARPOOLBOT
+2025-12-14 18:59:19,068 - __main__ - INFO - ==================================================
+2025-12-14 18:59:19,068 - __main__ - INFO - Инициализация базы данных...
+2025-12-14 18:59:19,070 - __main__ - INFO - База данных инициализирована успешно
+2025-12-14 18:59:19,157 - __main__ - INFO - Установлено 9 команд бота (без админских)
+2025-12-14 18:59:19,158 - __main__ - INFO - Все маршрутизаторы загружены
+2025-12-14 18:59:19,158 - __main__ - INFO - Фоновая задача очистки старых поездок запущена
+2025-12-14 18:59:19,172 - __main__ - INFO - Вебхук удален, обновления сброшены
+2025-12-14 18:59:19,172 - __main__ - INFO - ==================================================
+2025-12-14 18:59:19,172 - __main__ - INFO - Бот успешно запущен!
+2025-12-14 18:59:19,173 - __main__ - INFO - Доступные фоновые задачи:
+2025-12-14 18:59:19,173 - __main__ - INFO - 1. Очистка поездок старше 7 дней (каждый час)
+2025-12-14 18:59:19,173 - __main__ - INFO - ==================================================
+2025-12-14 18:59:19,173 - __main__ - INFO - Для остановки нажмите Ctrl+C
+2025-12-14 18:59:19,173 - __main__ - INFO - ==================================================
+2025-12-14 18:59:19,173 - aiogram.dispatcher - INFO - Start polling
+2025-12-14 18:59:19,190 - aiogram.dispatcher - INFO - Run polling for bot @edempvktoekat_bot id=8206789607 - 'CarPool'
+2025-12-14 18:59:23,953 - aiogram.event - INFO - Update id=48036547 is handled. Duration 86 ms by bot id=8206789607
+2025-12-14 19:00:19,168 - root - INFO - delete_old_rides: удалено 1 завершённых поездок (старше 15 мин).
+2025-12-14 19:00:19,168 - __main__ - INFO - cleanup_worker: удалено 1 поездок.
+2025-12-14 19:00:52,916 - aiogram.event - INFO - Update id=48036548 is handled. Duration 170 ms by bot id=8206789607
+2025-12-14 19:00:54,173 - aiogram.event - INFO - Update id=48036549 is handled. Duration 54 ms by bot id=8206789607
+2025-12-14 19:01:07,746 - aiogram.event - INFO - Update id=48036550 is not handled. Duration 2 ms by bot id=8206789607
+2025-12-14 19:01:11,366 - aiogram.event - INFO - Update id=48036551 is handled. Duration 138 ms by bot id=8206789607
+2025-12-14 19:01:12,856 - aiogram.event - INFO - Update id=48036552 is handled. Duration 40 ms by bot id=8206789607
+2025-12-14 19:01:14,661 - aiogram.event - INFO - Update id=48036553 is handled. Duration 45 ms by bot id=8206789607
+2025-12-14 19:01:15,784 - aiogram.event - INFO - Update id=48036554 is handled. Duration 37 ms by bot id=8206789607
+2025-12-14 19:01:34,859 - aiogram.event - INFO - Update id=48036555 is handled. Duration 100 ms by bot id=8206789607
+2025-12-14 19:01:39,436 - aiogram.event - INFO - Update id=48036556 is handled. Duration 52 ms by bot id=8206789607
+2025-12-14 19:01:41,334 - aiogram.event - INFO - Update id=48036557 is handled. Duration 54 ms by bot id=8206789607
+2025-12-14 19:01:48,826 - aiogram.event - INFO - Update id=48036558 is handled. Duration 111 ms by bot id=8206789607
+2025-12-14 19:01:51,048 - aiogram.event - INFO - Update id=48036559 is handled. Duration 82 ms by bot id=8206789607
+2025-12-14 19:01:54,637 - aiogram.event - INFO - Update id=48036560 is handled. Duration 353 ms by bot id=8206789607
+2025-12-14 19:01:57,304 - aiogram.event - INFO - Update id=48036561 is handled. Duration 47 ms by bot id=8206789607
+2025-12-14 19:01:58,508 - aiogram.event - INFO - Update id=48036562 is handled. Duration 51 ms by bot id=8206789607
+2025-12-14 19:02:00,888 - aiogram.event - INFO - Update id=48036563 is handled. Duration 63 ms by bot id=8206789607
+2025-12-14 19:02:01,998 - aiogram.event - INFO - Update id=48036564 is handled. Duration 48 ms by bot id=8206789607
+2025-12-14 19:02:03,545 - aiogram.event - INFO - Update id=48036565 is handled. Duration 48 ms by bot id=8206789607
+2025-12-14 19:02:05,091 - aiogram.event - INFO - Update id=48036566 is handled. Duration 122 ms by bot id=8206789607
+2025-12-14 19:02:07,643 - aiogram.event - INFO - Update id=48036567 is handled. Duration 85 ms by bot id=8206789607
+2025-12-14 19:02:09,646 - aiogram.event - INFO - Update id=48036568 is handled. Duration 80 ms by bot id=8206789607
+2025-12-14 19:02:21,250 - aiogram.event - INFO - Update id=48036569 is handled. Duration 119 ms by bot id=8206789607
+2025-12-14 19:02:24,841 - aiogram.event - INFO - Update id=48036570 is handled. Duration 107 ms by bot id=8206789607
+2025-12-14 19:02:26,565 - aiogram.event - INFO - Update id=48036571 is handled. Duration 188 ms by bot id=8206789607
+2025-12-14 19:02:37,601 - aiogram.event - INFO - Update id=48036572 is handled. Duration 113 ms by bot id=8206789607
+2025-12-14 19:02:40,235 - aiogram.event - INFO - Update id=48036573 is handled. Duration 151 ms by bot id=8206789607
+2025-12-14 19:02:42,009 - aiogram.event - INFO - Update id=48036574 is handled. Duration 255 ms by bot id=8206789607
+2025-12-14 19:02:52,983 - aiogram.event - INFO - Update id=48036575 is handled. Duration 102 ms by bot id=8206789607
+2025-12-14 19:02:59,351 - aiogram.event - INFO - Update id=48036576 is handled. Duration 76 ms by bot id=8206789607
+2025-12-14 19:03:02,045 - aiogram.event - INFO - Update id=48036577 is handled. Duration 107 ms by bot id=8206789607
+2025-12-14 19:03:08,417 - aiogram.event - INFO - Update id=48036578 is handled. Duration 162 ms by bot id=8206789607
+2025-12-14 19:03:17,502 - aiogram.event - INFO - Update id=48036579 is handled. Duration 148 ms by bot id=8206789607
+2025-12-14 19:03:30,093 - aiogram.event - INFO - Update id=48036580 is handled. Duration 166 ms by bot id=8206789607
+2025-12-14 19:03:41,717 - aiogram.event - INFO - Update id=48036581 is handled. Duration 70 ms by bot id=8206789607
+2025-12-14 19:03:43,709 - aiogram.event - INFO - Update id=48036582 is handled. Duration 207 ms by bot id=8206789607
+2025-12-14 19:03:50,791 - aiogram.event - INFO - Update id=48036583 is handled. Duration 57 ms by bot id=8206789607
+2025-12-14 19:03:54,619 - aiogram.event - INFO - Update id=48036584 is handled. Duration 47 ms by bot id=8206789607
+2025-12-14 19:04:01,689 - aiogram.event - INFO - Update id=48036585 is handled. Duration 84 ms by bot id=8206789607
+2025-12-14 19:04:06,281 - aiogram.event - INFO - Update id=48036586 is handled. Duration 142 ms by bot id=8206789607
+2025-12-14 19:04:09,163 - aiogram.event - INFO - Update id=48036587 is handled. Duration 119 ms by bot id=8206789607
+2025-12-14 19:04:12,568 - aiogram.event - INFO - Update id=48036588 is handled. Duration 147 ms by bot id=8206789607
+2025-12-14 19:04:14,102 - aiogram.event - INFO - Update id=48036589 is handled. Duration 113 ms by bot id=8206789607
+2025-12-14 19:04:17,277 - aiogram.event - INFO - Update id=48036590 is handled. Duration 114 ms by bot id=8206789607
+2025-12-14 19:04:58,499 - handlers.ride_offer - INFO - DEBUG _finalize_ride state data: {'from_city': 'Первоуральск', 'to_city': 'Екатеринбург', '_last_message': 'seats', 'seats': 1, 'date': '2025-12-15', 'selected_hour': '08', 'time': '08:40', 'price': 150}
+2025-12-14 19:04:58,588 - aiogram.event - INFO - Update id=48036591 is handled. Duration 90 ms by bot id=8206789607
+2025-12-14 19:05:19,595 - handlers.start - ERROR - Ошибка кнопки 'Настройки': cannot import name 'driver_settings' from 'handlers.ride_management' (/root/handlers/ride_management.py)
+2025-12-14 19:05:19,680 - aiogram.event - INFO - Update id=48036592 is handled. Duration 86 ms by bot id=8206789607
+2025-12-14 19:05:22,454 - handlers.start - ERROR - Ошибка кнопки 'Настройки': cannot import name 'driver_settings' from 'handlers.ride_management' (/root/handlers/ride_management.py)
+2025-12-14 19:05:22,775 - aiogram.event - INFO - Update id=48036593 is handled. Duration 322 ms by bot id=8206789607
+2025-12-14 19:05:33,484 - aiogram.event - INFO - Update id=48036594 is handled. Duration 48 ms by bot id=8206789607
+2025-12-14 19:05:35,704 - aiogram.event - INFO - Update id=48036595 is handled. Duration 48 ms by bot id=8206789607
+2025-12-14 19:05:36,999 - aiogram.event - INFO - Update id=48036596 is handled. Duration 54 ms by bot id=8206789607
+2025-12-14 19:05:39,157 - aiogram.event - INFO - Update id=48036597 is handled. Duration 48 ms by bot id=8206789607
+2025-12-14 19:05:40,254 - aiogram.event - INFO - Update id=48036598 is handled. Duration 47 ms by bot id=8206789607
+2025-12-14 19:05:44,344 - aiogram.event - INFO - Update id=48036599 is not handled. Duration 3 ms by bot id=8206789607
+2025-12-14 19:05:51,263 - aiogram.event - INFO - Update id=48036600 is handled. Duration 44 ms by bot id=8206789607
+2025-12-14 19:05:53,285 - aiogram.event - INFO - Update id=48036601 is handled. Duration 75 ms by bot id=8206789607
+2025-12-14 19:05:54,645 - handlers.booking - INFO - Обработка бронирования от пользователя 949563198, callback: book_2
+2025-12-14 19:05:54,648 - handlers.booking - INFO - Создано бронирование ID: 3
+2025-12-14 19:05:54,651 - handlers.booking - INFO - Автоподтверждение водителя 1411829425: False
+2025-12-14 19:05:54,782 - handlers.booking - INFO - Запрос на подтверждение отправлен водителю для booking_id: 3
+2025-12-14 19:05:54,782 - aiogram.event - INFO - Update id=48036602 is handled. Duration 139 ms by bot id=8206789607
+2025-12-14 19:06:05,068 - handlers.booking - INFO - Бронирование 3 подтверждено водителем 1411829425
+2025-12-14 19:06:05,069 - aiogram.event - INFO - Update id=48036603 is handled. Duration 454 ms by bot id=8206789607
+2025-12-14 19:06:26,100 - aiogram.event - INFO - Update id=48036604 is handled. Duration 99 ms by bot id=8206789607
+2025-12-14 19:06:30,678 - aiogram.event - INFO - Update id=48036605 is handled. Duration 48 ms by bot id=8206789607
+2025-12-15 03:50:28,805 - aiogram.event - INFO - Update id=48036606 is handled. Duration 111 ms by bot id=8206789607
+2025-12-15 03:50:34,214 - aiogram.event - INFO - Update id=48036607 is not handled. Duration 2 ms by bot id=8206789607
+2025-12-15 03:50:45,318 - aiogram.event - INFO - Update id=48036608 is not handled. Duration 2 ms by bot id=8206789607
+2025-12-15 03:50:47,023 - aiogram.event - INFO - Update id=48036609 is handled. Duration 78 ms by bot id=8206789607
+2025-12-15 03:50:48,615 - aiogram.event - INFO - Update id=48036610 is handled. Duration 53 ms by bot id=8206789607
+2025-12-15 03:50:53,314 - aiogram.event - INFO - Update id=48036611 is not handled. Duration 2 ms by bot id=8206789607
+2025-12-15 03:51:01,386 - aiogram.event - INFO - Update id=48036612 is handled. Duration 63 ms by bot id=8206789607
+2025-12-15 03:51:13,479 - aiogram.event - INFO - Update id=48036613 is handled. Duration 41 ms by bot id=8206789607
+2025-12-15 03:51:14,493 - aiogram.event - INFO - Update id=48036614 is handled. Duration 39 ms by bot id=8206789607
+2025-12-15 03:51:27,864 - aiogram.event - INFO - Update id=48036615 is handled. Duration 37 ms by bot id=8206789607
+2025-12-15 03:51:29,033 - aiogram.event - INFO - Update id=48036616 is handled. Duration 83 ms by bot id=8206789607
+2025-12-15 03:51:33,287 - aiogram.event - INFO - Update id=48036617 is handled. Duration 43 ms by bot id=8206789607
+2025-12-15 03:51:37,928 - aiogram.event - INFO - Update id=48036618 is not handled. Duration 2 ms by bot id=8206789607
+2025-12-15 03:51:43,009 - aiogram.event - INFO - Update id=48036619 is not handled. Duration 2 ms by bot id=8206789607
+2025-12-15 03:51:44,597 - aiogram.event - INFO - Update id=48036620 is not handled. Duration 2 ms by bot id=8206789607
+2025-12-15 03:51:44,815 - aiogram.event - INFO - Update id=48036621 is not handled. Duration 2 ms by bot id=8206789607
+2025-12-15 03:51:45,115 - aiogram.event - INFO - Update id=48036622 is not handled. Duration 3 ms by bot id=8206789607
+2025-12-15 03:51:45,392 - aiogram.event - INFO - Update id=48036623 is not handled. Duration 2 ms by bot id=8206789607
+2025-12-15 03:51:48,281 - aiogram.event - INFO - Update id=48036624 is not handled. Duration 2 ms by bot id=8206789607
+2025-12-15 04:45:10,905 - aiogram.event - INFO - Update id=48036625 is handled. Duration 87 ms by bot id=8206789607
+2025-12-15 04:45:12,368 - aiogram.event - INFO - Update id=48036626 is handled. Duration 64 ms by bot id=8206789607
+2025-12-15 04:45:13,830 - aiogram.event - INFO - Update id=48036627 is handled. Duration 100 ms by bot id=8206789607
+2025-12-15 04:45:15,842 - aiogram.event - INFO - Update id=48036628 is handled. Duration 80 ms by bot id=8206789607
+2025-12-15 04:45:19,965 - aiogram.event - INFO - Update id=48036629 is handled. Duration 65 ms by bot id=8206789607
+2025-12-15 04:45:28,415 - aiogram.event - INFO - Update id=48036630 is handled. Duration 39 ms by bot id=8206789607
+2025-12-15 04:45:30,111 - handlers.ride_offer - INFO - DEBUG _finalize_ride state data: {'action': 'repeat', 'from_city': 'Первоуральск', 'to_city': 'Екатеринбург', 'seats': 0, 'prev_description': 150, 'prev_price': 'Выезжаю от. Пятерочки у техникума. В Екатеринбурге еду через Гурзуфскую  до Гринвича', 'date': '2025-12-15', 'time': '08:00', 'price': 150}
+2025-12-15 04:45:30,179 - aiogram.event - INFO - Update id=48036631 is handled. Duration 69 ms by bot id=8206789607
+2025-12-15 04:45:41,069 - aiogram.event - INFO - Update id=48036632 is handled. Duration 138 ms by bot id=8206789607
+2025-12-15 04:45:42,821 - aiogram.event - INFO - Update id=48036633 is handled. Duration 48 ms by bot id=8206789607
+2025-12-15 04:45:43,791 - aiogram.event - INFO - Update id=48036634 is handled. Duration 70 ms by bot id=8206789607
+2025-12-15 04:55:22,201 - root - INFO - delete_old_rides: удалено 1 завершённых поездок (старше 15 мин).
+2025-12-15 04:55:22,202 - __main__ - INFO - cleanup_worker: удалено 1 поездок.
+2025-12-15 05:38:38,620 - aiogram.event - INFO - Update id=48036635 is handled. Duration 68 ms by bot id=8206789607
+2025-12-15 05:38:41,221 - aiogram.event - INFO - Update id=48036636 is handled. Duration 38 ms by bot id=8206789607
+2025-12-15 05:38:43,137 - aiogram.event - INFO - Update id=48036637 is handled. Duration 217 ms by bot id=8206789607
+2025-12-15 05:38:44,528 - aiogram.event - INFO - Update id=48036638 is handled. Duration 58 ms by bot id=8206789607
+2025-12-15 05:38:48,654 - aiogram.event - INFO - Update id=48036639 is handled. Duration 82 ms by bot id=8206789607
+2025-12-15 05:38:51,733 - handlers.ride_offer - INFO - DEBUG _finalize_ride state data: {'action': 'new', 'from_city': 'Екатеринбург', 'to_city': 'Первоуральск', '_last_message': 'seats', 'seats': 6, 'date': '2025-12-15', 'time': '15:00', 'price': 150}
+2025-12-15 05:38:51,777 - aiogram.event - INFO - Update id=48036640 is handled. Duration 44 ms by bot id=8206789607
+2025-12-15 05:39:17,717 - aiogram.event - INFO - Update id=48036641 is handled. Duration 64 ms by bot id=8206789607
+2025-12-15 05:39:19,218 - aiogram.event - INFO - Update id=48036642 is handled. Duration 93 ms by bot id=8206789607
+2025-12-15 05:39:22,346 - aiogram.event - INFO - Update id=48036643 is handled. Duration 36 ms by bot id=8206789607
+2025-12-15 05:39:29,251 - aiogram.event - INFO - Update id=48036644 is handled. Duration 62 ms by bot id=8206789607
+2025-12-15 05:39:32,308 - handlers.booking - INFO - Обработка бронирования от пользователя 878901319, callback: book_3
+2025-12-15 05:39:32,311 - handlers.booking - INFO - Создано бронирование ID: 4
+2025-12-15 05:39:32,314 - handlers.booking - INFO - Автоподтверждение водителя 1411829425: False
+2025-12-15 05:39:32,412 - handlers.booking - INFO - Запрос на подтверждение отправлен водителю для booking_id: 4
+2025-12-15 05:39:32,412 - aiogram.event - INFO - Update id=48036645 is handled. Duration 106 ms by bot id=8206789607
+2025-12-15 05:39:35,558 - handlers.booking - INFO - Бронирование 4 подтверждено водителем 1411829425
+2025-12-15 05:39:35,559 - aiogram.event - INFO - Update id=48036646 is handled. Duration 100 ms by bot id=8206789607
+2025-12-15 05:40:02,874 - aiogram.event - INFO - Update id=48036647 is handled. Duration 75 ms by bot id=8206789607
+2025-12-15 05:40:07,545 - aiogram.event - INFO - Update id=48036648 is handled. Duration 67 ms by bot id=8206789607
+2025-12-15 05:40:11,417 - aiogram.event - INFO - Update id=48036649 is handled. Duration 146 ms by bot id=8206789607
+2025-12-15 05:40:13,296 - aiogram.event - INFO - Update id=48036650 is handled. Duration 296 ms by bot id=8206789607
+2025-12-15 06:44:20,808 - aiogram.event - INFO - Update id=48036651 is handled. Duration 64 ms by bot id=8206789607
+2025-12-15 06:44:21,948 - aiogram.event - INFO - Update id=48036652 is handled. Duration 32 ms by bot id=8206789607
+2025-12-15 06:44:23,235 - aiogram.event - INFO - Update id=48036653 is handled. Duration 40 ms by bot id=8206789607
+2025-12-15 06:44:24,190 - aiogram.event - INFO - Update id=48036654 is handled. Duration 68 ms by bot id=8206789607
+2025-12-15 06:44:34,225 - aiogram.event - INFO - Update id=48036655 is handled. Duration 73 ms by bot id=8206789607
+2025-12-15 06:44:36,040 - handlers.start - ERROR - Ошибка кнопки 'Настройки': cannot import name 'driver_settings' from 'handlers.ride_management' (/root/handlers/ride_management.py)
+2025-12-15 06:44:36,082 - aiogram.event - INFO - Update id=48036656 is handled. Duration 43 ms by bot id=8206789607
+2025-12-15 06:44:37,541 - aiogram.event - INFO - Update id=48036657 is handled. Duration 46 ms by bot id=8206789607
+2025-12-15 06:44:40,736 - aiogram.event - INFO - Update id=48036658 is not handled. Duration 2 ms by bot id=8206789607
+2025-12-15 06:45:52,753 - aiogram.dispatcher - WARNING - Received SIGTERM signal
+2025-12-15 06:45:52,754 - aiogram.dispatcher - INFO - Polling stopped for bot @edempvktoekat_bot id=8206789607 - 'CarPool'
+2025-12-15 06:45:52,755 - aiogram.dispatcher - INFO - Polling stopped
+2025-12-15 06:45:53,006 - __main__ - INFO - 
+==================================================
+2025-12-15 06:45:53,006 - __main__ - INFO - Завершение работы бота...
+2025-12-15 06:45:53,006 - __main__ - INFO - ==================================================
+2025-12-15 06:45:55,276 - __main__ - INFO - ==================================================
+2025-12-15 06:45:55,277 - __main__ - INFO - ЗАПУСК БОТА CARPOOLBOT
+2025-12-15 06:45:55,277 - __main__ - INFO - ==================================================
+2025-12-15 06:45:55,277 - __main__ - INFO - Инициализация базы данных...
+2025-12-15 06:45:55,279 - __main__ - INFO - База данных инициализирована успешно
+2025-12-15 06:45:55,365 - __main__ - INFO - Установлено 9 команд бота (без админских)
+2025-12-15 06:45:55,366 - __main__ - INFO - Все маршрутизаторы загружены
+2025-12-15 06:45:55,366 - __main__ - INFO - Фоновая задача очистки старых поездок запущена
+2025-12-15 06:45:55,386 - __main__ - INFO - Вебхук удален, обновления сброшены
+2025-12-15 06:45:55,386 - __main__ - INFO - ==================================================
+2025-12-15 06:45:55,386 - __main__ - INFO - Бот успешно запущен!
+2025-12-15 06:45:55,386 - __main__ - INFO - Доступные фоновые задачи:
+2025-12-15 06:45:55,387 - __main__ - INFO - 1. Очистка поездок старше 7 дней (каждый час)
+2025-12-15 06:45:55,387 - __main__ - INFO - ==================================================
+2025-12-15 06:45:55,387 - __main__ - INFO - Для остановки нажмите Ctrl+C
+2025-12-15 06:45:55,387 - __main__ - INFO - ==================================================
+2025-12-15 06:45:55,387 - aiogram.dispatcher - INFO - Start polling
+2025-12-15 06:45:55,407 - aiogram.dispatcher - INFO - Run polling for bot @edempvktoekat_bot id=8206789607 - 'CarPool'
+2025-12-15 06:48:11,095 - aiogram.dispatcher - WARNING - Received SIGTERM signal
+2025-12-15 06:48:11,096 - aiogram.dispatcher - INFO - Polling stopped for bot @edempvktoekat_bot id=8206789607 - 'CarPool'
+2025-12-15 06:48:11,096 - aiogram.dispatcher - INFO - Polling stopped
+2025-12-15 06:48:11,348 - __main__ - INFO - 
+==================================================
+2025-12-15 06:48:11,349 - __main__ - INFO - Завершение работы бота...
+2025-12-15 06:48:11,349 - __main__ - INFO - ==================================================
+2025-12-15 06:48:13,482 - __main__ - INFO - ==================================================
+2025-12-15 06:48:13,483 - __main__ - INFO - ЗАПУСК БОТА CARPOOLBOT
+2025-12-15 06:48:13,483 - __main__ - INFO - ==================================================
+2025-12-15 06:48:13,483 - __main__ - INFO - Инициализация базы данных...
+2025-12-15 06:48:13,485 - __main__ - INFO - База данных инициализирована успешно
+2025-12-15 06:48:13,576 - __main__ - INFO - Установлено 9 команд бота (без админских)
+2025-12-15 06:48:13,577 - __main__ - INFO - Все маршрутизаторы загружены
+2025-12-15 06:48:13,577 - __main__ - INFO - Фоновая задача очистки старых поездок запущена
+2025-12-15 06:48:13,597 - __main__ - INFO - Вебхук удален, обновления сброшены
+2025-12-15 06:48:13,598 - __main__ - INFO - ==================================================
+2025-12-15 06:48:13,598 - __main__ - INFO - Бот успешно запущен!
+2025-12-15 06:48:13,598 - __main__ - INFO - Доступные фоновые задачи:
+2025-12-15 06:48:13,598 - __main__ - INFO - 1. Очистка поездок старше 7 дней (каждый час)
+2025-12-15 06:48:13,598 - __main__ - INFO - ==================================================
+2025-12-15 06:48:13,598 - __main__ - INFO - Для остановки нажмите Ctrl+C
+2025-12-15 06:48:13,598 - __main__ - INFO - ==================================================
+2025-12-15 06:48:13,599 - aiogram.dispatcher - INFO - Start polling
+2025-12-15 06:48:13,624 - aiogram.dispatcher - INFO - Run polling for bot @edempvktoekat_bot id=8206789607 - 'CarPool'
+2025-12-15 06:48:24,979 - aiogram.event - INFO - Update id=48036659 is handled. Duration 83 ms by bot id=8206789607
+2025-12-15 06:48:27,221 - aiogram.event - INFO - Update id=48036660 is handled. Duration 39 ms by bot id=8206789607
+2025-12-15 06:48:28,535 - aiogram.event - INFO - Update id=48036661 is not handled. Duration 2 ms by bot id=8206789607
+2025-12-15 06:49:26,460 - handlers.start - ERROR - Ошибка кнопки 'Настройки': cannot import name 'driver_settings' from 'handlers.ride_management' (/root/handlers/ride_management.py)
+2025-12-15 06:49:26,533 - aiogram.event - INFO - Update id=48036662 is handled. Duration 74 ms by bot id=8206789607
+2025-12-15 06:49:29,411 - handlers.start - ERROR - Ошибка кнопки 'Настройки': cannot import name 'driver_settings' from 'handlers.ride_management' (/root/handlers/ride_management.py)
+2025-12-15 06:49:29,467 - aiogram.event - INFO - Update id=48036663 is handled. Duration 58 ms by bot id=8206789607
+2025-12-15 06:49:31,233 - aiogram.event - INFO - Update id=48036664 is handled. Duration 98 ms by bot id=8206789607
+2025-12-15 06:49:32,505 - handlers.start - ERROR - Ошибка кнопки 'Настройки': cannot import name 'driver_settings' from 'handlers.ride_management' (/root/handlers/ride_management.py)
+2025-12-15 06:49:32,558 - aiogram.event - INFO - Update id=48036665 is handled. Duration 54 ms by bot id=8206789607
+2025-12-15 06:49:33,684 - aiogram.event - INFO - Update id=48036666 is handled. Duration 74 ms by bot id=8206789607
+2025-12-15 06:49:36,759 - aiogram.event - INFO - Update id=48036667 is handled. Duration 70 ms by bot id=8206789607
+2025-12-15 06:49:38,880 - aiogram.event - INFO - Update id=48036668 is handled. Duration 131 ms by bot id=8206789607
+2025-12-15 06:49:40,352 - aiogram.event - INFO - Update id=48036669 is handled. Duration 42 ms by bot id=8206789607
+2025-12-15 06:49:41,695 - aiogram.event - INFO - Update id=48036670 is handled. Duration 101 ms by bot id=8206789607
+2025-12-15 06:49:53,824 - aiogram.event - INFO - Update id=48036671 is handled. Duration 62 ms by bot id=8206789607
+2025-12-15 06:49:55,207 - aiogram.event - INFO - Update id=48036672 is handled. Duration 86 ms by bot id=8206789607
+2025-12-15 06:50:00,197 - aiogram.event - INFO - Update id=48036673 is handled. Duration 50 ms by bot id=8206789607
+2025-12-15 06:50:02,102 - aiogram.event - INFO - Update id=48036674 is handled. Duration 60 ms by bot id=8206789607
+2025-12-15 06:50:07,093 - aiogram.event - INFO - Update id=48036675 is handled. Duration 42 ms by bot id=8206789607
+2025-12-15 06:50:09,983 - aiogram.event - INFO - Update id=48036676 is handled. Duration 64 ms by bot id=8206789607
+2025-12-15 06:50:15,535 - aiogram.event - INFO - Update id=48036677 is handled. Duration 49 ms by bot id=8206789607
+2025-12-15 06:50:17,758 - aiogram.event - INFO - Update id=48036678 is handled. Duration 148 ms by bot id=8206789607
+2025-12-15 06:50:24,875 - aiogram.event - INFO - Update id=48036679 is not handled. Duration 3 ms by bot id=8206789607
+2025-12-15 06:50:27,351 - aiogram.event - INFO - Update id=48036680 is handled. Duration 59 ms by bot id=8206789607
+2025-12-15 06:50:33,645 - aiogram.event - INFO - Update id=48036681 is handled. Duration 53 ms by bot id=8206789607
+2025-12-15 06:59:20,887 - aiogram.dispatcher - WARNING - Received SIGTERM signal
+2025-12-15 06:59:20,888 - aiogram.dispatcher - INFO - Polling stopped for bot @edempvktoekat_bot id=8206789607 - 'CarPool'
+2025-12-15 06:59:20,888 - aiogram.dispatcher - INFO - Polling stopped
+2025-12-15 06:59:21,139 - __main__ - INFO - 
+==================================================
+2025-12-15 06:59:21,139 - __main__ - INFO - Завершение работы бота...
+2025-12-15 06:59:21,139 - __main__ - INFO - ==================================================
+2025-12-15 06:59:23,158 - __main__ - INFO - ==================================================
+2025-12-15 06:59:23,158 - __main__ - INFO - ЗАПУСК БОТА CARPOOLBOT
+2025-12-15 06:59:23,159 - __main__ - INFO - ==================================================
+2025-12-15 06:59:23,159 - __main__ - INFO - Инициализация базы данных...
+2025-12-15 06:59:23,160 - __main__ - INFO - База данных инициализирована успешно
+2025-12-15 06:59:23,232 - __main__ - INFO - Установлено 9 команд бота (без админских)
+2025-12-15 06:59:23,233 - __main__ - INFO - Все маршрутизаторы загружены
+2025-12-15 06:59:23,233 - __main__ - INFO - Фоновая задача очистки старых поездок запущена
+2025-12-15 06:59:23,249 - __main__ - INFO - Вебхук удален, обновления сброшены
+2025-12-15 06:59:23,249 - __main__ - INFO - ==================================================
+2025-12-15 06:59:23,249 - __main__ - INFO - Бот успешно запущен!
+2025-12-15 06:59:23,249 - __main__ - INFO - Доступные фоновые задачи:
+2025-12-15 06:59:23,250 - __main__ - INFO - 1. Очистка поездок старше 7 дней (каждый час)
+2025-12-15 06:59:23,250 - __main__ - INFO - ==================================================
+2025-12-15 06:59:23,250 - __main__ - INFO - Для остановки нажмите Ctrl+C
+2025-12-15 06:59:23,250 - __main__ - INFO - ==================================================
+2025-12-15 06:59:23,250 - aiogram.dispatcher - INFO - Start polling
+2025-12-15 06:59:23,267 - aiogram.dispatcher - INFO - Run polling for bot @edempvktoekat_bot id=8206789607 - 'CarPool'
+2025-12-15 06:59:37,158 - aiogram.event - INFO - Update id=48036682 is handled. Duration 83 ms by bot id=8206789607
+2025-12-15 06:59:55,843 - aiogram.event - INFO - Update id=48036683 is handled. Duration 80 ms by bot id=8206789607
+2025-12-15 06:59:57,485 - aiogram.event - INFO - Update id=48036684 is handled. Duration 99 ms by bot id=8206789607
+2025-12-15 07:00:00,084 - aiogram.event - INFO - Update id=48036685 is handled. Duration 110 ms by bot id=8206789607
+2025-12-15 07:00:01,690 - aiogram.event - INFO - Update id=48036686 is handled. Duration 58 ms by bot id=8206789607
+2025-12-15 07:00:02,990 - aiogram.event - INFO - Update id=48036687 is handled. Duration 62 ms by bot id=8206789607
+2025-12-15 07:00:11,127 - aiogram.event - INFO - Update id=48036688 is handled. Duration 79 ms by bot id=8206789607
+2025-12-15 07:00:12,353 - aiogram.event - INFO - Update id=48036689 is handled. Duration 140 ms by bot id=8206789607
+2025-12-15 07:00:14,001 - aiogram.event - INFO - Update id=48036690 is handled. Duration 84 ms by bot id=8206789607
+2025-12-15 07:00:16,154 - handlers.admin - ERROR - Ошибка загрузки поездок: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+2025-12-15 07:00:16,209 - aiogram.event - INFO - Update id=48036691 is handled. Duration 204 ms by bot id=8206789607
+2025-12-15 07:00:17,448 - aiogram.event - INFO - Update id=48036692 is handled. Duration 74 ms by bot id=8206789607
+2025-12-15 07:00:18,944 - aiogram.event - INFO - Update id=48036693 is handled. Duration 47 ms by bot id=8206789607
+2025-12-15 07:00:20,364 - aiogram.event - INFO - Update id=48036694 is handled. Duration 69 ms by bot id=8206789607
+2025-12-15 07:00:24,587 - aiogram.event - INFO - Update id=48036695 is handled. Duration 69 ms by bot id=8206789607
+2025-12-15 07:00:25,654 - aiogram.event - INFO - Update id=48036696 is handled. Duration 51 ms by bot id=8206789607
+2025-12-15 07:00:28,160 - aiogram.event - INFO - Update id=48036697 is handled. Duration 69 ms by bot id=8206789607
+2025-12-15 07:00:30,405 - aiogram.event - INFO - Update id=48036698 is handled. Duration 42 ms by bot id=8206789607
+2025-12-15 07:00:32,168 - aiogram.event - INFO - Update id=48036699 is handled. Duration 65 ms by bot id=8206789607
+2025-12-15 07:00:34,860 - aiogram.event - INFO - Update id=48036700 is handled. Duration 69 ms by bot id=8206789607
+2025-12-15 07:00:36,470 - aiogram.event - INFO - Update id=48036701 is handled. Duration 42 ms by bot id=8206789607
+2025-12-15 07:00:38,117 - aiogram.event - INFO - Update id=48036702 is handled. Duration 76 ms by bot id=8206789607
+2025-12-15 07:00:39,989 - aiogram.event - INFO - Update id=48036703 is handled. Duration 43 ms by bot id=8206789607
+2025-12-15 07:00:41,134 - aiogram.event - INFO - Update id=48036704 is handled. Duration 70 ms by bot id=8206789607
+2025-12-15 07:00:45,191 - aiogram.event - INFO - Update id=48036705 is handled. Duration 220 ms by bot id=8206789607
+2025-12-15 07:00:47,927 - aiogram.event - INFO - Update id=48036706 is handled. Duration 111 ms by bot id=8206789607
+2025-12-15 07:00:49,460 - aiogram.event - INFO - Update id=48036707 is handled. Duration 42 ms by bot id=8206789607
+2025-12-15 07:00:51,509 - aiogram.event - INFO - Update id=48036708 is handled. Duration 258 ms by bot id=8206789607
+2025-12-15 07:01:06,945 - aiogram.event - INFO - Update id=48036709 is handled. Duration 91 ms by bot id=8206789607
+2025-12-15 07:01:24,460 - aiogram.event - INFO - Update id=48036710 is handled. Duration 77 ms by bot id=8206789607
+2025-12-15 07:01:26,223 - aiogram.event - INFO - Update id=48036711 is handled. Duration 44 ms by bot id=8206789607
+2025-12-15 07:01:27,401 - aiogram.event - INFO - Update id=48036712 is handled. Duration 41 ms by bot id=8206789607
+2025-12-15 07:01:28,424 - aiogram.event - INFO - Update id=48036713 is handled. Duration 112 ms by bot id=8206789607
+2025-12-15 07:01:31,231 - handlers.booking - INFO - Обработка бронирования от пользователя 949563198, callback: book_3
+2025-12-15 07:01:31,234 - handlers.booking - INFO - Создано бронирование ID: 5
+2025-12-15 07:01:31,236 - handlers.booking - INFO - Автоподтверждение водителя 1411829425: True
+2025-12-15 07:01:31,363 - handlers.booking - INFO - Бронирование 5 автоматически подтверждено
+2025-12-15 07:01:31,363 - aiogram.event - INFO - Update id=48036714 is handled. Duration 134 ms by bot id=8206789607
+2025-12-15 07:07:30,963 - aiogram.dispatcher - WARNING - Received SIGTERM signal
+2025-12-15 07:07:30,964 - aiogram.dispatcher - INFO - Polling stopped for bot @edempvktoekat_bot id=8206789607 - 'CarPool'
+2025-12-15 07:07:30,964 - aiogram.dispatcher - INFO - Polling stopped
+2025-12-15 07:07:31,215 - __main__ - INFO - 
+==================================================
+2025-12-15 07:07:31,215 - __main__ - INFO - Завершение работы бота...
+2025-12-15 07:07:31,215 - __main__ - INFO - ==================================================
+2025-12-15 07:07:33,285 - __main__ - INFO - ==================================================
+2025-12-15 07:07:33,285 - __main__ - INFO - ЗАПУСК БОТА CARPOOLBOT
+2025-12-15 07:07:33,285 - __main__ - INFO - ==================================================
+2025-12-15 07:07:33,285 - __main__ - INFO - Инициализация базы данных...
+2025-12-15 07:07:33,287 - __main__ - INFO - База данных инициализирована успешно
+2025-12-15 07:07:33,368 - __main__ - INFO - Установлено 9 команд бота (без админских)
+2025-12-15 07:07:33,369 - __main__ - INFO - Все маршрутизаторы загружены
+2025-12-15 07:07:33,369 - __main__ - INFO - Фоновая задача очистки старых поездок запущена
+2025-12-15 07:07:33,386 - __main__ - INFO - Вебхук удален, обновления сброшены
+2025-12-15 07:07:33,387 - __main__ - INFO - ==================================================
+2025-12-15 07:07:33,387 - __main__ - INFO - Бот успешно запущен!
+2025-12-15 07:07:33,387 - __main__ - INFO - Доступные фоновые задачи:
+2025-12-15 07:07:33,387 - __main__ - INFO - 1. Очистка поездок старше 7 дней (каждый час)
+2025-12-15 07:07:33,387 - __main__ - INFO - ==================================================
+2025-12-15 07:07:33,387 - __main__ - INFO - Для остановки нажмите Ctrl+C
+2025-12-15 07:07:33,387 - __main__ - INFO - ==================================================
+2025-12-15 07:07:33,388 - aiogram.dispatcher - INFO - Start polling
+2025-12-15 07:07:33,408 - aiogram.dispatcher - INFO - Run polling for bot @edempvktoekat_bot id=8206789607 - 'CarPool'
+2025-12-15 07:07:42,694 - aiogram.event - INFO - Update id=48036715 is handled. Duration 82 ms by bot id=8206789607
+2025-12-15 07:07:43,770 - aiogram.event - INFO - Update id=48036716 is handled. Duration 64 ms by bot id=8206789607
+2025-12-15 07:08:00,034 - aiogram.event - INFO - Update id=48036717 is handled. Duration 88 ms by bot id=8206789607
+2025-12-15 07:09:10,787 - aiogram.event - INFO - Update id=48036718 is not handled. Duration 2 ms by bot id=8206789607
+2025-12-15 07:09:17,253 - aiogram.event - INFO - Update id=48036719 is handled. Duration 85 ms by bot id=8206789607
+2025-12-15 07:09:19,290 - aiogram.event - INFO - Update id=48036720 is handled. Duration 42 ms by bot id=8206789607
+2025-12-15 07:09:22,673 - aiogram.event - INFO - Update id=48036721 is not handled. Duration 2 ms by bot id=8206789607
+2025-12-15 07:09:23,888 - aiogram.event - INFO - Update id=48036722 is not handled. Duration 2 ms by bot id=8206789607
+2025-12-15 07:11:14,465 - aiogram.event - INFO - Update id=48036723 is handled. Duration 74 ms by bot id=8206789607
+2025-12-15 07:16:35,033 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [Errno 104] Connection reset by peer
+2025-12-15 07:16:35,034 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8206789607)
+2025-12-15 07:16:46,092 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 8206789607)
+2025-12-15 07:19:15,070 - aiogram.dispatcher - WARNING - Received SIGTERM signal
+2025-12-15 07:19:15,071 - aiogram.dispatcher - INFO - Polling stopped for bot @edempvktoekat_bot id=8206789607 - 'CarPool'
+2025-12-15 07:19:15,071 - aiogram.dispatcher - INFO - Polling stopped
+2025-12-15 07:19:15,322 - __main__ - INFO - 
+==================================================
+2025-12-15 07:19:15,322 - __main__ - INFO - Завершение работы бота...
+2025-12-15 07:19:15,323 - __main__ - INFO - ==================================================
+2025-12-15 07:19:17,411 - __main__ - INFO - ==================================================
+2025-12-15 07:19:17,411 - __main__ - INFO - ЗАПУСК БОТА CARPOOLBOT
+2025-12-15 07:19:17,412 - __main__ - INFO - ==================================================
+2025-12-15 07:19:17,412 - __main__ - INFO - Инициализация базы данных...
+2025-12-15 07:19:17,413 - __main__ - INFO - База данных инициализирована успешно
+2025-12-15 07:19:17,482 - __main__ - INFO - Установлено 9 команд бота (без админских)
+2025-12-15 07:19:17,482 - __main__ - INFO - Все маршрутизаторы загружены
+2025-12-15 07:19:17,483 - __main__ - INFO - Фоновая задача очистки старых поездок запущена
+2025-12-15 07:19:17,497 - __main__ - INFO - Вебхук удален, обновления сброшены
+2025-12-15 07:19:17,498 - __main__ - INFO - ==================================================
+2025-12-15 07:19:17,498 - __main__ - INFO - Бот успешно запущен!
+2025-12-15 07:19:17,498 - __main__ - INFO - Доступные фоновые задачи:
+2025-12-15 07:19:17,498 - __main__ - INFO - 1. Очистка поездок старше 7 дней (каждый час)
+2025-12-15 07:19:17,498 - __main__ - INFO - ==================================================
+2025-12-15 07:19:17,498 - __main__ - INFO - Для остановки нажмите Ctrl+C
+2025-12-15 07:19:17,498 - __main__ - INFO - ==================================================
+2025-12-15 07:19:17,499 - aiogram.dispatcher - INFO - Start polling
+2025-12-15 07:19:17,515 - aiogram.dispatcher - INFO - Run polling for bot @edempvktoekat_bot id=8206789607 - 'CarPool'
+2025-12-15 07:20:19,581 - aiogram.event - INFO - Update id=48036724 is handled. Duration 96 ms by bot id=8206789607
+2025-12-15 07:20:20,848 - aiogram.event - INFO - Update id=48036725 is not handled. Duration 3 ms by bot id=8206789607
+2025-12-15 07:20:23,993 - aiogram.event - INFO - Update id=48036726 is not handled. Duration 2 ms by bot id=8206789607
+2025-12-15 07:21:33,948 - aiogram.event - INFO - Update id=48036727 is not handled. Duration 2 ms by bot id=8206789607
+2025-12-15 07:21:36,335 - aiogram.event - INFO - Update id=48036728 is handled. Duration 83 ms by bot id=8206789607
+2025-12-15 07:21:37,539 - aiogram.event - INFO - Update id=48036729 is handled. Duration 43 ms by bot id=8206789607
+2025-12-15 07:21:39,623 - aiogram.event - INFO - Update id=48036730 is not handled. Duration 2 ms by bot id=8206789607
+2025-12-15 07:21:41,442 - aiogram.event - INFO - Update id=48036731 is not handled. Duration 2 ms by bot id=8206789607
+2025-12-15 09:03:20,787 - aiogram.event - INFO - Update id=48036732 is handled. Duration 177 ms by bot id=8206789607
+2025-12-15 09:03:22,731 - aiogram.event - INFO - Update id=48036733 is handled. Duration 148 ms by bot id=8206789607
+2025-12-15 09:03:27,958 - aiogram.event - INFO - Update id=48036734 is handled. Duration 41 ms by bot id=8206789607
+2025-12-15 09:03:30,611 - aiogram.event - INFO - Update id=48036735 is handled. Duration 64 ms by bot id=8206789607
+2025-12-15 09:03:32,235 - aiogram.event - INFO - Update id=48036736 is handled. Duration 90 ms by bot id=8206789607
+2025-12-15 09:07:28,165 - aiogram.event - INFO - Update id=48036737 is handled. Duration 118 ms by bot id=8206789607
+2025-12-15 09:07:32,351 - aiogram.event - INFO - Update id=48036738 is handled. Duration 53 ms by bot id=8206789607
+2025-12-15 09:07:38,328 - aiogram.event - INFO - Update id=48036739 is handled. Duration 120 ms by bot id=8206789607
+2025-12-15 09:07:40,638 - aiogram.event - INFO - Update id=48036740 is handled. Duration 62 ms by bot id=8206789607
+2025-12-15 09:07:41,973 - aiogram.event - INFO - Update id=48036741 is handled. Duration 92 ms by bot id=8206789607
+2025-12-15 09:07:48,887 - aiogram.event - INFO - Update id=48036742 is handled. Duration 47 ms by bot id=8206789607
+2025-12-15 09:07:51,806 - aiogram.event - INFO - Update id=48036743 is handled. Duration 55 ms by bot id=8206789607
+2025-12-15 09:07:56,267 - aiogram.event - INFO - Update id=48036744 is handled. Duration 88 ms by bot id=8206789607
+2025-12-15 09:07:58,827 - aiogram.event - INFO - Update id=48036745 is handled. Duration 76 ms by bot id=8206789607
+2025-12-15 09:08:00,350 - aiogram.event - INFO - Update id=48036746 is handled. Duration 84 ms by bot id=8206789607
+2025-12-15 09:08:01,833 - aiogram.event - INFO - Update id=48036747 is handled. Duration 76 ms by bot id=8206789607
+2025-12-15 09:08:12,704 - aiogram.event - INFO - Update id=48036748 is handled. Duration 50 ms by bot id=8206789607
+2025-12-15 09:10:14,007 - handlers.ride_offer - INFO - DEBUG _finalize_ride state data: {'action': 'new', 'from_city': 'Екатеринбург', 'to_city': 'Первоуральск', '_last_message': 'seats', 'seats': 1, 'date': '2025-12-15', 'time': '19:10', 'selected_hour': '19', 'price': 150}
+2025-12-15 09:10:14,085 - aiogram.event - INFO - Update id=48036749 is handled. Duration 79 ms by bot id=8206789607
+2025-12-15 09:12:33,553 - aiogram.event - INFO - Update id=48036750 is handled. Duration 67 ms by bot id=8206789607
+2025-12-15 09:12:40,320 - aiogram.event - INFO - Update id=48036751 is handled. Duration 75 ms by bot id=8206789607
+2025-12-15 09:12:42,220 - aiogram.event - INFO - Update id=48036752 is handled. Duration 103 ms by bot id=8206789607
+2025-12-15 09:12:51,176 - aiogram.event - INFO - Update id=48036753 is handled. Duration 42 ms by bot id=8206789607
+2025-12-15 09:12:54,035 - aiogram.event - INFO - Update id=48036754 is handled. Duration 122 ms by bot id=8206789607
+2025-12-15 09:12:57,009 - handlers.booking - INFO - Обработка бронирования от пользователя 698428765, callback: book_4
+2025-12-15 09:12:57,013 - handlers.booking - INFO - Создано бронирование ID: 6
+2025-12-15 09:12:57,016 - handlers.booking - INFO - Автоподтверждение водителя 1411829425: True
+2025-12-15 09:12:57,151 - handlers.booking - INFO - Бронирование 6 автоматически подтверждено
+2025-12-15 09:12:57,151 - aiogram.event - INFO - Update id=48036755 is handled. Duration 144 ms by bot id=8206789607
+2025-12-15 09:13:24,122 - aiogram.event - INFO - Update id=48036756 is handled. Duration 174 ms by bot id=8206789607
+2025-12-15 09:13:59,302 - aiogram.event - INFO - Update id=48036757 is handled. Duration 127 ms by bot id=8206789607
+2025-12-15 09:14:02,086 - aiogram.event - INFO - Update id=48036758 is not handled. Duration 2 ms by bot id=8206789607
+2025-12-15 09:14:04,789 - aiogram.event - INFO - Update id=48036759 is not handled. Duration 2 ms by bot id=8206789607
+2025-12-15 09:14:14,248 - aiogram.event - INFO - Update id=48036760 is handled. Duration 43 ms by bot id=8206789607
+2025-12-15 10:12:54,596 - aiogram.event - INFO - Update id=48036761 is handled. Duration 67 ms by bot id=8206789607
+2025-12-15 10:13:14,252 - aiogram.event - INFO - Update id=48036762 is not handled. Duration 2 ms by bot id=8206789607
+2025-12-15 10:13:16,129 - aiogram.event - INFO - Update id=48036763 is not handled. Duration 2 ms by bot id=8206789607
+2025-12-15 10:13:17,318 - aiogram.event - INFO - Update id=48036764 is not handled. Duration 2 ms by bot id=8206789607
+2025-12-15 11:15:18,657 - root - INFO - delete_old_rides: удалено 1 завершённых поездок (старше 15 мин).
+2025-12-15 11:15:18,658 - __main__ - INFO - cleanup_worker: удалено 1 поездок.
+2025-12-15 12:38:57,529 - aiogram.dispatcher - WARNING - Received SIGTERM signal
+2025-12-15 12:38:57,529 - aiogram.dispatcher - INFO - Polling stopped for bot @edempvktoekat_bot id=8206789607 - 'CarPool'
+2025-12-15 12:38:57,529 - aiogram.dispatcher - INFO - Polling stopped
+2025-12-15 12:38:57,780 - __main__ - INFO - 
+==================================================
+2025-12-15 12:38:57,780 - __main__ - INFO - Завершение работы бота...
+2025-12-15 12:38:57,780 - __main__ - INFO - ==================================================
+2025-12-15 12:38:59,999 - __main__ - INFO - ==================================================
+2025-12-15 12:38:59,999 - __main__ - INFO - ЗАПУСК БОТА CARPOOLBOT
+2025-12-15 12:39:00,000 - __main__ - INFO - ==================================================
+2025-12-15 12:39:00,000 - __main__ - INFO - Инициализация базы данных...
+2025-12-15 12:39:00,002 - __main__ - INFO - База данных инициализирована успешно
+2025-12-15 12:39:00,086 - __main__ - INFO - Установлено 9 команд бота (без админских)
+2025-12-15 12:39:00,087 - __main__ - INFO - Все маршрутизаторы загружены
+2025-12-15 12:39:00,087 - __main__ - INFO - Фоновая задача очистки старых поездок запущена
+2025-12-15 12:39:00,106 - __main__ - INFO - Вебхук удален, обновления сброшены
+2025-12-15 12:39:00,106 - __main__ - INFO - ==================================================
+2025-12-15 12:39:00,106 - __main__ - INFO - Бот успешно запущен!
+2025-12-15 12:39:00,106 - __main__ - INFO - Доступные фоновые задачи:
+2025-12-15 12:39:00,106 - __main__ - INFO - 1. Очистка поездок старше 7 дней (каждый час)
+2025-12-15 12:39:00,106 - __main__ - INFO - ==================================================
+2025-12-15 12:39:00,107 - __main__ - INFO - Для остановки нажмите Ctrl+C
+2025-12-15 12:39:00,107 - __main__ - INFO - ==================================================
+2025-12-15 12:39:00,107 - aiogram.dispatcher - INFO - Start polling
+2025-12-15 12:39:00,133 - aiogram.dispatcher - INFO - Run polling for bot @edempvktoekat_bot id=8206789607 - 'CarPool'
+2025-12-15 12:39:27,923 - aiogram.event - INFO - Update id=48036765 is handled. Duration 120 ms by bot id=8206789607
+2025-12-15 12:39:34,122 - aiogram.event - INFO - Update id=48036766 is handled. Duration 70 ms by bot id=8206789607
+2025-12-15 12:39:40,640 - aiogram.event - INFO - Update id=48036767 is handled. Duration 94 ms by bot id=8206789607
+2025-12-15 12:50:49,167 - aiogram.event - INFO - Update id=48036768 is handled. Duration 71 ms by bot id=8206789607
+2025-12-15 12:50:55,167 - aiogram.event - INFO - Update id=48036769 is handled. Duration 63 ms by bot id=8206789607
+2025-12-15 12:50:57,524 - aiogram.event - INFO - Update id=48036770 is handled. Duration 53 ms by bot id=8206789607
+2025-12-15 12:50:59,984 - aiogram.event - INFO - Update id=48036771 is handled. Duration 42 ms by bot id=8206789607
+2025-12-15 12:53:32,650 - aiogram.event - INFO - Update id=48036772 is handled. Duration 70 ms by bot id=8206789607
+2025-12-15 12:53:34,096 - aiogram.event - INFO - Update id=48036773 is handled. Duration 63 ms by bot id=8206789607
+2025-12-15 12:53:35,701 - aiogram.event - INFO - Update id=48036774 is handled. Duration 51 ms by bot id=8206789607
+2025-12-15 13:36:31,985 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [Errno 104] Connection reset by peer
+2025-12-15 13:36:31,986 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8206789607)
+2025-12-15 13:36:43,033 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 8206789607)
+2025-12-15 14:10:12,037 - aiogram.event - INFO - Update id=48036775 is handled. Duration 120 ms by bot id=8206789607
+2025-12-15 14:10:13,399 - aiogram.event - INFO - Update id=48036776 is handled. Duration 93 ms by bot id=8206789607
+2025-12-15 14:10:15,121 - aiogram.event - INFO - Update id=48036777 is handled. Duration 68 ms by bot id=8206789607
+2025-12-15 14:10:17,925 - aiogram.event - INFO - Update id=48036778 is handled. Duration 66 ms by bot id=8206789607
+2025-12-15 14:10:22,654 - aiogram.event - INFO - Update id=48036779 is handled. Duration 80 ms by bot id=8206789607
+2025-12-15 14:10:28,760 - aiogram.event - INFO - Update id=48036780 is handled. Duration 45 ms by bot id=8206789607
+2025-12-15 14:10:36,608 - aiogram.event - INFO - Update id=48036781 is handled. Duration 77 ms by bot id=8206789607
+2025-12-15 14:18:45,203 - aiogram.dispatcher - WARNING - Received SIGTERM signal
+2025-12-15 14:18:45,203 - aiogram.dispatcher - INFO - Polling stopped for bot @edempvktoekat_bot id=8206789607 - 'CarPool'
+2025-12-15 14:18:45,204 - aiogram.dispatcher - INFO - Polling stopped
+2025-12-15 14:18:45,454 - __main__ - INFO - 
+==================================================
+2025-12-15 14:18:45,454 - __main__ - INFO - Завершение работы бота...
+2025-12-15 14:18:45,455 - __main__ - INFO - ==================================================
+2025-12-15 14:34:24,929 - __main__ - INFO - ==================================================
+2025-12-15 14:34:24,930 - __main__ - INFO - ЗАПУСК БОТА CARPOOLBOT
+2025-12-15 14:34:24,930 - __main__ - INFO - ==================================================
+2025-12-15 14:34:24,930 - __main__ - INFO - Инициализация базы данных...
+2025-12-15 14:34:24,932 - __main__ - INFO - База данных инициализирована успешно
+2025-12-15 14:34:25,110 - __main__ - INFO - Установлено 9 команд бота (без админских)
+2025-12-15 14:34:25,111 - __main__ - INFO - Все маршрутизаторы загружены
+2025-12-15 14:34:25,111 - __main__ - INFO - Фоновая задача очистки старых поездок запущена
+2025-12-15 14:34:25,135 - __main__ - INFO - Вебхук удален, обновления сброшены
+2025-12-15 14:34:25,135 - __main__ - INFO - ==================================================
+2025-12-15 14:34:25,135 - __main__ - INFO - Бот успешно запущен!
+2025-12-15 14:34:25,135 - __main__ - INFO - Доступные фоновые задачи:
+2025-12-15 14:34:25,136 - __main__ - INFO - 1. Очистка поездок старше 7 дней (каждый час)
+2025-12-15 14:34:25,136 - __main__ - INFO - ==================================================
+2025-12-15 14:34:25,136 - __main__ - INFO - Для остановки нажмите Ctrl+C
+2025-12-15 14:34:25,136 - __main__ - INFO - ==================================================
+2025-12-15 14:34:25,136 - aiogram.dispatcher - INFO - Start polling
+2025-12-15 14:34:25,162 - aiogram.dispatcher - INFO - Run polling for bot @edempvktoekat_bot id=8206789607 - 'CarPool'
+2025-12-15 14:34:29,901 - aiogram.event - INFO - Update id=48036785 is handled. Duration 122 ms by bot id=8206789607
+2025-12-15 14:34:37,201 - aiogram.event - INFO - Update id=48036786 is handled. Duration 52 ms by bot id=8206789607
+2025-12-15 14:34:39,196 - aiogram.event - INFO - Update id=48036787 is handled. Duration 414 ms by bot id=8206789607
+2025-12-15 14:34:45,836 - aiogram.event - INFO - Update id=48036788 is handled. Duration 97 ms by bot id=8206789607
+2025-12-15 14:34:48,994 - aiogram.event - INFO - Update id=48036789 is handled. Duration 82 ms by bot id=8206789607
+2025-12-15 14:34:51,060 - aiogram.event - INFO - Update id=48036790 is handled. Duration 50 ms by bot id=8206789607
+2025-12-15 14:34:53,242 - aiogram.event - INFO - Update id=48036791 is handled. Duration 71 ms by bot id=8206789607
+2025-12-15 14:34:56,041 - aiogram.event - INFO - Update id=48036792 is handled. Duration 94 ms by bot id=8206789607
+2025-12-15 14:36:46,091 - aiogram.dispatcher - WARNING - Received SIGTERM signal
+2025-12-15 14:36:46,091 - aiogram.dispatcher - INFO - Polling stopped for bot @edempvktoekat_bot id=8206789607 - 'CarPool'
+2025-12-15 14:36:46,092 - aiogram.dispatcher - INFO - Polling stopped
+2025-12-15 14:36:46,343 - __main__ - INFO - 
+==================================================
+2025-12-15 14:36:46,343 - __main__ - INFO - Завершение работы бота...
+2025-12-15 14:36:46,343 - __main__ - INFO - ==================================================
+2025-12-15 14:36:48,420 - __main__ - INFO - ==================================================
+2025-12-15 14:36:48,421 - __main__ - INFO - ЗАПУСК БОТА CARPOOLBOT
+2025-12-15 14:36:48,421 - __main__ - INFO - ==================================================
+2025-12-15 14:36:48,421 - __main__ - INFO - Инициализация базы данных...
+2025-12-15 14:36:48,423 - __main__ - INFO - База данных инициализирована успешно
+2025-12-15 14:36:48,502 - __main__ - INFO - Установлено 9 команд бота (без админских)
+2025-12-15 14:36:48,503 - __main__ - INFO - Все маршрутизаторы загружены
+2025-12-15 14:36:48,503 - __main__ - INFO - Фоновая задача очистки старых поездок запущена
+2025-12-15 14:36:48,520 - __main__ - INFO - Вебхук удален, обновления сброшены
+2025-12-15 14:36:48,520 - __main__ - INFO - ==================================================
+2025-12-15 14:36:48,520 - __main__ - INFO - Бот успешно запущен!
+2025-12-15 14:36:48,520 - __main__ - INFO - Доступные фоновые задачи:
+2025-12-15 14:36:48,520 - __main__ - INFO - 1. Очистка поездок старше 7 дней (каждый час)
+2025-12-15 14:36:48,520 - __main__ - INFO - ==================================================
+2025-12-15 14:36:48,521 - __main__ - INFO - Для остановки нажмите Ctrl+C
+2025-12-15 14:36:48,521 - __main__ - INFO - ==================================================
+2025-12-15 14:36:48,521 - aiogram.dispatcher - INFO - Start polling
+2025-12-15 14:36:48,537 - aiogram.dispatcher - INFO - Run polling for bot @edempvktoekat_bot id=8206789607 - 'CarPool'
+2025-12-15 14:36:53,080 - aiogram.event - INFO - Update id=48036793 is handled. Duration 101 ms by bot id=8206789607
+2025-12-15 14:37:42,330 - aiogram.dispatcher - WARNING - Received SIGTERM signal
+2025-12-15 14:37:42,331 - aiogram.dispatcher - INFO - Polling stopped for bot @edempvktoekat_bot id=8206789607 - 'CarPool'
+2025-12-15 14:37:42,331 - aiogram.dispatcher - INFO - Polling stopped
+2025-12-15 14:37:42,582 - __main__ - INFO - 
+==================================================
+2025-12-15 14:37:42,582 - __main__ - INFO - Завершение работы бота...
+2025-12-15 14:37:42,582 - __main__ - INFO - ==================================================
+2025-12-15 14:37:44,894 - __main__ - INFO - ==================================================
+2025-12-15 14:37:44,895 - __main__ - INFO - ЗАПУСК БОТА CARPOOLBOT
+2025-12-15 14:37:44,895 - __main__ - INFO - ==================================================
+2025-12-15 14:37:44,895 - __main__ - INFO - Инициализация базы данных...
+2025-12-15 14:37:44,897 - __main__ - INFO - База данных инициализирована успешно
+2025-12-15 14:37:44,971 - __main__ - INFO - Установлено 9 команд бота (без админских)
+2025-12-15 14:37:44,972 - __main__ - INFO - Все маршрутизаторы загружены
+2025-12-15 14:37:44,972 - __main__ - INFO - Фоновая задача очистки старых поездок запущена
+2025-12-15 14:37:44,989 - __main__ - INFO - Вебхук удален, обновления сброшены
+2025-12-15 14:37:44,989 - __main__ - INFO - ==================================================
+2025-12-15 14:37:44,989 - __main__ - INFO - Бот успешно запущен!
+2025-12-15 14:37:44,990 - __main__ - INFO - Доступные фоновые задачи:
+2025-12-15 14:37:44,990 - __main__ - INFO - 1. Очистка поездок старше 7 дней (каждый час)
+2025-12-15 14:37:44,990 - __main__ - INFO - ==================================================
+2025-12-15 14:37:44,990 - __main__ - INFO - Для остановки нажмите Ctrl+C
+2025-12-15 14:37:44,990 - __main__ - INFO - ==================================================
+2025-12-15 14:37:44,991 - aiogram.dispatcher - INFO - Start polling
+2025-12-15 14:37:45,009 - aiogram.dispatcher - INFO - Run polling for bot @edempvktoekat_bot id=8206789607 - 'CarPool'
+2025-12-15 14:37:50,785 - aiogram.event - INFO - Update id=48036794 is handled. Duration 199 ms by bot id=8206789607
+2025-12-15 14:38:02,962 - aiogram.dispatcher - WARNING - Received SIGTERM signal
+2025-12-15 14:38:02,962 - aiogram.dispatcher - INFO - Polling stopped for bot @edempvktoekat_bot id=8206789607 - 'CarPool'
+2025-12-15 14:38:02,962 - aiogram.dispatcher - INFO - Polling stopped
+2025-12-15 14:38:03,213 - __main__ - INFO - 
+==================================================
+2025-12-15 14:38:03,213 - __main__ - INFO - Завершение работы бота...
+2025-12-15 14:38:03,213 - __main__ - INFO - ==================================================
+2025-12-15 14:38:05,312 - __main__ - INFO - ==================================================
+2025-12-15 14:38:05,313 - __main__ - INFO - ЗАПУСК БОТА CARPOOLBOT
+2025-12-15 14:38:05,313 - __main__ - INFO - ==================================================
+2025-12-15 14:38:05,313 - __main__ - INFO - Инициализация базы данных...
+2025-12-15 14:38:05,315 - __main__ - INFO - База данных инициализирована успешно
+2025-12-15 14:38:05,433 - __main__ - INFO - Установлено 9 команд бота (без админских)
+2025-12-15 14:38:05,434 - __main__ - INFO - Все маршрутизаторы загружены
+2025-12-15 14:38:05,434 - __main__ - INFO - Фоновая задача очистки старых поездок запущена
+2025-12-15 14:38:05,449 - __main__ - INFO - Вебхук удален, обновления сброшены
+2025-12-15 14:38:05,450 - __main__ - INFO - ==================================================
+2025-12-15 14:38:05,450 - __main__ - INFO - Бот успешно запущен!
+2025-12-15 14:38:05,450 - __main__ - INFO - Доступные фоновые задачи:
+2025-12-15 14:38:05,450 - __main__ - INFO - 1. Очистка поездок старше 7 дней (каждый час)
+2025-12-15 14:38:05,450 - __main__ - INFO - ==================================================
+2025-12-15 14:38:05,450 - __main__ - INFO - Для остановки нажмите Ctrl+C
+2025-12-15 14:38:05,450 - __main__ - INFO - ==================================================
+2025-12-15 14:38:05,451 - aiogram.dispatcher - INFO - Start polling
+2025-12-15 14:38:05,467 - aiogram.dispatcher - INFO - Run polling for bot @edempvktoekat_bot id=8206789607 - 'CarPool'
+2025-12-15 14:38:08,744 - aiogram.event - INFO - Update id=48036795 is handled. Duration 91 ms by bot id=8206789607
+2025-12-15 14:39:21,392 - aiogram.event - INFO - Update id=48036796 is handled. Duration 173 ms by bot id=8206789607
+2025-12-15 14:39:22,255 - aiogram.event - INFO - Update id=48036797 is handled. Duration 40 ms by bot id=8206789607
+2025-12-15 14:39:28,098 - aiogram.event - INFO - Update id=48036798 is handled. Duration 44 ms by bot id=8206789607
+2025-12-15 14:39:30,486 - aiogram.event - INFO - Update id=48036799 is handled. Duration 65 ms by bot id=8206789607
+2025-12-15 14:58:48,867 - aiogram.event - INFO - Update id=48036800 is handled. Duration 86 ms by bot id=8206789607
+2025-12-15 14:58:52,379 - aiogram.event - INFO - Update id=48036801 is handled. Duration 54 ms by bot id=8206789607
+2025-12-15 14:58:53,748 - aiogram.event - INFO - Update id=48036802 is handled. Duration 79 ms by bot id=8206789607
+2025-12-15 14:58:58,872 - aiogram.event - INFO - Update id=48036803 is handled. Duration 83 ms by bot id=8206789607
+2025-12-15 14:59:05,361 - aiogram.event - INFO - Update id=48036804 is handled. Duration 131 ms by bot id=8206789607
+2025-12-15 14:59:13,929 - aiogram.event - INFO - Update id=48036805 is handled. Duration 206 ms by bot id=8206789607
+2025-12-15 15:25:05,645 - root - INFO - delete_old_rides: удалено 1 завершённых поездок (старше 15 мин).
+2025-12-15 15:25:05,645 - __main__ - INFO - cleanup_worker: удалено 1 поездок.
+2025-12-15 15:37:55,189 - aiogram.event - INFO - Update id=48036806 is handled. Duration 206 ms by bot id=8206789607
+2025-12-15 15:37:56,764 - aiogram.event - INFO - Update id=48036807 is handled. Duration 63 ms by bot id=8206789607
+2025-12-15 16:22:56,926 - aiogram.event - INFO - Update id=48036808 is handled. Duration 87 ms by bot id=8206789607
+2025-12-15 16:23:01,278 - aiogram.event - INFO - Update id=48036809 is handled. Duration 38 ms by bot id=8206789607
+2025-12-15 16:23:05,251 - aiogram.event - INFO - Update id=48036810 is handled. Duration 67 ms by bot id=8206789607
+2025-12-15 16:23:12,473 - aiogram.event - INFO - Update id=48036811 is handled. Duration 89 ms by bot id=8206789607
+2025-12-15 16:23:15,925 - aiogram.event - INFO - Update id=48036812 is handled. Duration 192 ms by bot id=8206789607
+2025-12-15 16:23:18,774 - aiogram.event - INFO - Update id=48036813 is handled. Duration 73 ms by bot id=8206789607
+2025-12-15 16:23:20,371 - aiogram.event - INFO - Update id=48036814 is handled. Duration 206 ms by bot id=8206789607
+2025-12-15 16:23:24,234 - aiogram.event - INFO - Update id=48036815 is handled. Duration 69 ms by bot id=8206789607
+2025-12-15 16:23:58,502 - handlers.ride_offer - INFO - DEBUG _finalize_ride state data: {'action': 'new', 'from_city': 'Первоуральск', 'to_city': 'Екатеринбург', '_last_message': 'seats', 'seats': 1, 'date': '2025-12-16', 'selected_hour': '08', 'time': '08:40', 'price': 150}
+2025-12-15 16:23:58,580 - aiogram.event - INFO - Update id=48036816 is handled. Duration 79 ms by bot id=8206789607
+2025-12-15 16:24:24,116 - aiogram.event - INFO - Update id=48036817 is handled. Duration 73 ms by bot id=8206789607
+2025-12-15 16:24:44,790 - aiogram.event - INFO - Update id=48036818 is handled. Duration 73 ms by bot id=8206789607
+2025-12-15 16:24:46,583 - aiogram.event - INFO - Update id=48036819 is handled. Duration 316 ms by bot id=8206789607
+2025-12-15 16:25:08,257 - aiogram.event - INFO - Update id=48036820 is handled. Duration 95 ms by bot id=8206789607
+2025-12-15 16:25:11,477 - aiogram.event - INFO - Update id=48036821 is handled. Duration 47 ms by bot id=8206789607
+2025-12-15 16:25:27,939 - handlers.booking - INFO - Обработка бронирования от пользователя 949563198, callback: book_5
+2025-12-15 16:25:27,943 - handlers.booking - INFO - Создано бронирование ID: 7
+2025-12-15 16:25:27,946 - handlers.booking - INFO - Автоподтверждение водителя 1411829425: True
+2025-12-15 16:25:28,237 - handlers.booking - INFO - Бронирование 7 автоматически подтверждено
+2025-12-15 16:25:28,238 - aiogram.event - INFO - Update id=48036822 is handled. Duration 300 ms by bot id=8206789607
+2025-12-15 16:25:34,593 - aiogram.event - INFO - Update id=48036823 is handled. Duration 89 ms by bot id=8206789607
+2025-12-15 16:25:41,774 - aiogram.event - INFO - Update id=48036824 is handled. Duration 90 ms by bot id=8206789607
+2025-12-15 16:25:44,300 - aiogram.event - INFO - Update id=48036825 is handled. Duration 426 ms by bot id=8206789607
+2025-12-15 16:51:35,138 - aiogram.event - INFO - Update id=48036826 is handled. Duration 95 ms by bot id=8206789607
+2025-12-15 16:52:58,827 - aiogram.event - INFO - Update id=48036827 is handled. Duration 92 ms by bot id=8206789607
+2025-12-15 16:53:06,316 - aiogram.event - INFO - Update id=48036828 is handled. Duration 118 ms by bot id=8206789607
+2025-12-15 16:53:12,311 - aiogram.event - INFO - Update id=48036829 is not handled. Duration 2 ms by bot id=8206789607
+2025-12-15 16:53:13,854 - aiogram.event - INFO - Update id=48036830 is not handled. Duration 2 ms by bot id=8206789607
+2025-12-15 16:53:15,198 - aiogram.event - INFO - Update id=48036831 is handled. Duration 51 ms by bot id=8206789607
+2025-12-15 16:53:17,444 - aiogram.event - INFO - Update id=48036832 is handled. Duration 49 ms by bot id=8206789607
+2025-12-15 16:53:20,684 - aiogram.event - INFO - Update id=48036833 is handled. Duration 60 ms by bot id=8206789607
+2025-12-15 16:53:26,685 - aiogram.event - INFO - Update id=48036834 is handled. Duration 53 ms by bot id=8206789607
+2025-12-15 16:53:32,891 - aiogram.event - INFO - Update id=48036835 is handled. Duration 71 ms by bot id=8206789607
+2025-12-15 16:53:37,189 - aiogram.event - INFO - Update id=48036836 is handled. Duration 78 ms by bot id=8206789607
+2025-12-15 16:53:45,890 - aiogram.event - INFO - Update id=48036837 is handled. Duration 48 ms by bot id=8206789607
+2025-12-15 16:53:47,865 - aiogram.event - INFO - Update id=48036838 is handled. Duration 106 ms by bot id=8206789607

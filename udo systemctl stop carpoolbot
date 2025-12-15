@@ -1,0 +1,19 @@
+[0;1;32m●[0m carpoolbot.service - CarPoolBot Telegram Bot
+     Loaded: loaded (/etc/systemd/system/carpoolbot.service; enabled; vendor preset: enabled)
+     Active: [0;1;32mactive (running)[0m since Fri 2025-12-12 14:50:11 CET; 2h 3min ago
+   Main PID: 59556 (python3)
+      Tasks: 2 (limit: 1049)
+     Memory: 134.7M
+     CGroup: /system.slice/carpoolbot.service
+             └─59556 /usr/bin/python3 /root/main.py
+
+Dec 12 16:49:28 1400555.vds.as210546.net carpoolbot[59556]: 2025-12-12 16:49:28,756 - aiogram.event - INFO - Update id=48035710 is handled. Duration 67 ms by bot id=8206789607
+Dec 12 16:49:34 1400555.vds.as210546.net carpoolbot[59556]: 2025-12-12 16:49:34,412 - aiogram.event - INFO - Update id=48035711 is handled. Duration 50 ms by bot id=8206789607
+Dec 12 16:49:42 1400555.vds.as210546.net carpoolbot[59556]: 2025-12-12 16:49:42,423 - aiogram.event - INFO - Update id=48035712 is handled. Duration 69 ms by bot id=8206789607
+Dec 12 16:49:44 1400555.vds.as210546.net carpoolbot[59556]: 2025-12-12 16:49:44,007 - aiogram.event - INFO - Update id=48035713 is handled. Duration 165 ms by bot id=8206789607
+Dec 12 16:49:45 1400555.vds.as210546.net carpoolbot[59556]: 2025-12-12 16:49:45,763 - aiogram.event - INFO - Update id=48035714 is handled. Duration 53 ms by bot id=8206789607
+Dec 12 16:49:48 1400555.vds.as210546.net carpoolbot[59556]: 2025-12-12 16:49:48,706 - aiogram.event - INFO - Update id=48035715 is handled. Duration 51 ms by bot id=8206789607
+Dec 12 16:49:50 1400555.vds.as210546.net carpoolbot[59556]: 2025-12-12 16:49:50,970 - aiogram.event - INFO - Update id=48035716 is handled. Duration 59 ms by bot id=8206789607
+Dec 12 16:49:58 1400555.vds.as210546.net carpoolbot[59556]: 2025-12-12 16:49:58,347 - aiogram.event - INFO - Update id=48035717 is handled. Duration 71 ms by bot id=8206789607
+Dec 12 16:49:59 1400555.vds.as210546.net carpoolbot[59556]: DEBUG: Ошибка импорта: cannot import name 'show_passenger_bookings' from 'handlers.booking' (/root/handlers/booking.py)
+Dec 12 16:49:59 1400555.vds.as210546.net carpoolbot[59556]: 2025-12-12 16:49:59,164 - aiogram.event - INFO - Update id=48035718 is handled. Duration 47 ms by bot id=8206789607
